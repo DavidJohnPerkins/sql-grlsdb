@@ -24,35 +24,51 @@ BEGIN
 	SET NOCOUNT ON
 
 	BEGIN TRY 
-		DECLARE @abbrev	GRLS.l1_abbrev = (SELECT JSON_VALUE(@p_input_json, '$."abbrev"'))
+		--DECLARE @abbrev	GRLS.l1_abbrev = (SELECT JSON_VALUE(@p_input_json, '$."abbrev"'))
+		DECLARE @abbrev varchar(5) = (SELECT JSON_VALUE(@p_input_json, '$."abbrev"'))
 
 		IF ISNULL(@abbrev, '') = ''
    			RAISERROR ('The abbrev attribute is not present - operation failed.', 16, 1)
 
-		IF NOT EXISTS (SELECT 1 FROM GRLS.attribute_level_1 l1 WHERE l1.abbrev = @abbrev)
-   			RAISERROR ('Level 1 attribute %s not found - operation failed.', 16, 1, @abbrev)
+		IF NOT EXISTS (SELECT 1 FROM GRLS.attribute_level_1 l1 WHERE l1.abbrev = @abbrev) AND @abbrev != 'ALL'
+   			RAISERROR ('Level 1 attribute %s not found or ALL not specified - operation failed.', 16, 1, @abbrev)
+
+		IF @abbrev != 'ALL'
+			SET @abbrev = @abbrev + '%'
+		ELSE
+			SET @abbrev = '%'
 
 		IF @p_debug = 1 
 			PRINT @abbrev
 
 		IF @p_execute = 1
 		BEGIN
+			WITH w_all AS (
+				SELECT
+					l1.abbrev,
+					l2.l2_desc + CONVERT(varchar(10), x.so) COLLATE DATABASE_DEFAULT AS l2_desc,
+					l2.l2_sort_order
+				FROM
+					GRLS.attribute_level_2 l2 
+					INNER JOIN GRLS.attribute_level_1 l1 
+					ON l2.l1_id = l1.l1_id 
+					CROSS APPLY (
+						SELECT 
+							' (1.' + CONVERT(varchar,([value])) + ')' 
+						from 
+							GENERATE_SERIES(0, CASE WHEN l1.for_aggregation = 1 THEN 4 ELSE 0 END, 1) 
+					) x (so)
+			)
 			SELECT
-				l2.l2_desc + CONVERT(varchar(10), x.so) COLLATE DATABASE_DEFAULT AS l2_desc
+				w.abbrev,
+				w.l2_desc
 			FROM
-				GRLS.attribute_level_2 l2 
-				INNER JOIN GRLS.attribute_level_1 l1 
-				ON l2.l1_id = l1.l1_id 
-				CROSS APPLY (
-                    SELECT 
-                        ' (1.' + CONVERT(varchar,([value])) + ')' 
-                    from 
-                        GENERATE_SERIES(0, CASE WHEN l1.for_aggregation = 1 THEN 4 ELSE 0 END, 1) 
-				) x (so)
+				w_all w 
 			WHERE
-				l1.abbrev = @abbrev
+				w.abbrev LIKE @abbrev
 			ORDER BY 
-				l2.l2_sort_order
+				w.abbrev,
+				w.l2_sort_order
 		END
 	END TRY
 
