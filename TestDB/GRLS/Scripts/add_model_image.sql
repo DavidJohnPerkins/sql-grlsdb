@@ -3,35 +3,35 @@ GO
 
 DECLARE @images_json	COMMON.json = '
 	{
-		"sobriquet":	"ASPEN_A",
+		"sobriquet":	"NATALIE_HEART",
 		"update_type":	"C",
 		"images": [
 			{
-				"image_url":	"https://www.kindgirls.com/girlsp/aspen-a.jpg",
+				"image_url":	"natalie-heart.jpg",
 				"image_type_abbrev":	"TH"
 			},
 			{
-				"image_url":	"https://gals.kindgirls.com/d009/aspen_23646/aspen_23646_4.jpg",
+				"image_url":	"natalie-heart-digital-desire_08.jpg",
 				"image_type_abbrev":	"RF"
 			},
 			{
-				"image_url":	"https://gals.kindgirls.com/d009/aspen_23646/aspen_23646_3.jpg",
+				"image_url":	"natalie-come-to-my-garden-xart_15.jpg",
 				"image_type_abbrev":	"FA"
 			},
 			{
-				"image_url":	"https://gals.kindgirls.com/d009/aspen_23646/aspen_23646_13.jpg",
+				"image_url":	"natalie_heart_11507_4.jpg",
 				"image_type_abbrev":	"BR"
 			},
 			{
-				"image_url":	"https://gals.kindgirls.com/d009/aspen_23646/aspen_23646_14.jpg",
+				"image_url":	"jaslene-jade-natalie-heart-fleeting-passion-passionhd_02.jpg",
 				"image_type_abbrev":	"PF"
 			},
 			{
-				"image_url":	"https://gals.kindgirls.com/d009/aspen_52690/aspen_52690_11.jpg",
+				"image_url":	"natalie-heart-my-beating-heart-holly-randall_16.jpg",
 				"image_type_abbrev":	"PR"
 			},
 			{
-				"image_url":	"https://gals.kindgirls.com/d009/aspen_52690/aspen_52690_13.jpg",
+				"image_url":	"natalie-heart-undressing-in-bed-digital-desire_15.jpg",
 				"image_type_abbrev":	"AR"
 			}
 		]
