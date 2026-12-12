@@ -1,0 +1,1280 @@
+[
+  {
+    "abbrev": "ASHP",
+    "l2_desc": "Balanced",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 6
+  },
+  {
+    "abbrev": "ASHP",
+    "l2_desc": "Boyish",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 12,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "ASHP",
+    "l2_desc": "Flat",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "ASHP",
+    "l2_desc": "Heavy Lower Sag",
+    "LATEADOL": 5,
+    "FULLERFIGURE": 5,
+    "LATEADOLLEVEL": 5,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "ASHP",
+    "l2_desc": "Peach",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "ASHP",
+    "l2_desc": "Rounded",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 1,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "ASHP",
+    "l2_desc": "Slight Lower Sag",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 8,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "ASIZ",
+    "l2_desc": "Heavy",
+    "LATEADOL": 6,
+    "FULLERFIGURE": 6,
+    "LATEADOLLEVEL": 6,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "ASIZ",
+    "l2_desc": "Large",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 8,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "ASIZ",
+    "l2_desc": "Medium",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 12,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "ASIZ",
+    "l2_desc": "Oversize",
+    "LATEADOL": 5,
+    "FULLERFIGURE": 5,
+    "LATEADOLLEVEL": 5,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "ASIZ",
+    "l2_desc": "Petite",
+    "LATEADOL": 15,
+    "FULLERFIGURE": 15,
+    "LATEADOLLEVEL": 15,
+    "NOPREF": 10,
+    "SIMPLE": 6
+  },
+  {
+    "abbrev": "ASIZ",
+    "l2_desc": "Small / Flat",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "ATTR",
+    "l2_desc": "Beautiful",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 13,
+    "NOPREF": 10,
+    "SIMPLE": 6
+  },
+  {
+    "abbrev": "ATTR",
+    "l2_desc": "Cosmetic-led",
+    "LATEADOL": 5,
+    "FULLERFIGURE": 5,
+    "LATEADOLLEVEL": 5,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "ATTR",
+    "l2_desc": "Gamine",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "ATTR",
+    "l2_desc": "Girl-Next-Door",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 8,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "ATTR",
+    "l2_desc": "Knockout",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 6
+  },
+  {
+    "abbrev": "ATTR",
+    "l2_desc": "Plain",
+    "LATEADOL": 4,
+    "FULLERFIGURE": 4,
+    "LATEADOLLEVEL": 4,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "ATTR",
+    "l2_desc": "Pretty",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "ATTR",
+    "l2_desc": "Ten",
+    "LATEADOL": 16,
+    "FULLERFIGURE": 16,
+    "LATEADOLLEVEL": 16,
+    "NOPREF": 10,
+    "SIMPLE": 7
+  },
+  {
+    "abbrev": "BILD",
+    "l2_desc": "Extra-Petite",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 7
+  },
+  {
+    "abbrev": "BILD",
+    "l2_desc": "Heavy",
+    "LATEADOL": 5,
+    "FULLERFIGURE": 5,
+    "LATEADOLLEVEL": 5,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "BILD",
+    "l2_desc": "Heavy-Regular",
+    "LATEADOL": 6,
+    "FULLERFIGURE": 6,
+    "LATEADOLLEVEL": 6,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "BILD",
+    "l2_desc": "Petite",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 6
+  },
+  {
+    "abbrev": "BILD",
+    "l2_desc": "Regular",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 12,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "BILD",
+    "l2_desc": "Regular-Petite",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 13,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "BILD",
+    "l2_desc": "Tall-Petite",
+    "LATEADOL": 15,
+    "FULLERFIGURE": 15,
+    "LATEADOLLEVEL": 15,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "BRDR",
+    "l2_desc": "Heavy",
+    "LATEADOL": 4,
+    "FULLERFIGURE": 4,
+    "LATEADOLLEVEL": 4,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "BRDR",
+    "l2_desc": "Moderate",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "BRDR",
+    "l2_desc": "None",
+    "LATEADOL": 15,
+    "FULLERFIGURE": 15,
+    "LATEADOLLEVEL": 15,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "BRDR",
+    "l2_desc": "Slight",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 13,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "BRSH",
+    "l2_desc": "Conical",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 12,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "BRSH",
+    "l2_desc": "Dome",
+    "LATEADOL": 9,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 9,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "BRSH",
+    "l2_desc": "Full",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 9,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "BRSH",
+    "l2_desc": "Nubs",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "BRSH",
+    "l2_desc": "Pendulous",
+    "LATEADOL": 7,
+    "FULLERFIGURE": 7,
+    "LATEADOLLEVEL": 7,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "BRSH",
+    "l2_desc": "Semi-Pendulous",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "BRSH",
+    "l2_desc": "Semi-Pendulous Globe",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 12,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "BSIZ",
+    "l2_desc": "Flat",
+    "LATEADOL": 15,
+    "FULLERFIGURE": 15,
+    "LATEADOLLEVEL": 15,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "BSIZ",
+    "l2_desc": "Large",
+    "LATEADOL": 5,
+    "FULLERFIGURE": 5,
+    "LATEADOLLEVEL": 5,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "BSIZ",
+    "l2_desc": "Medium",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 13,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "BSIZ",
+    "l2_desc": "Oversized",
+    "LATEADOL": 2,
+    "FULLERFIGURE": 2,
+    "LATEADOLLEVEL": 2,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "BSIZ",
+    "l2_desc": "Small",
+    "LATEADOL": 18,
+    "FULLERFIGURE": 18,
+    "LATEADOLLEVEL": 18,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "CMPX",
+    "l2_desc": "Asian",
+    "LATEADOL": 7,
+    "FULLERFIGURE": 7,
+    "LATEADOLLEVEL": 7,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "CMPX",
+    "l2_desc": "Dark",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 12,
+    "NOPREF": 10,
+    "SIMPLE": 6
+  },
+  {
+    "abbrev": "CMPX",
+    "l2_desc": "Fair",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "CMPX",
+    "l2_desc": "Freckled",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 13,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "CMPX",
+    "l2_desc": "Mediterranean",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 12,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "CMPX",
+    "l2_desc": "Pale",
+    "LATEADOL": 6,
+    "FULLERFIGURE": 6,
+    "LATEADOLLEVEL": 6,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "ETHN",
+    "l2_desc": "Afro-Caribbean",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 8,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "ETHN",
+    "l2_desc": "Chinese",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 8,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "ETHN",
+    "l2_desc": "Indian Asian",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "ETHN",
+    "l2_desc": "Indonesian",
+    "LATEADOL": 9,
+    "FULLERFIGURE": 9,
+    "LATEADOLLEVEL": 9,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "ETHN",
+    "l2_desc": "Japanese",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 8,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "ETHN",
+    "l2_desc": "Latino",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 13,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "ETHN",
+    "l2_desc": "White",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "EYES",
+    "l2_desc": "Blue",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 24,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "EYES",
+    "l2_desc": "Brown",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 27,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "EYES",
+    "l2_desc": "Dark Brown",
+    "LATEADOL": 16,
+    "FULLERFIGURE": 16,
+    "LATEADOLLEVEL": 28,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "EYES",
+    "l2_desc": "Deep Grey",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 26,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "EYES",
+    "l2_desc": "Green",
+    "LATEADOL": 9,
+    "FULLERFIGURE": 9,
+    "LATEADOLLEVEL": 22,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "EYES",
+    "l2_desc": "Grey",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 25,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "EYES",
+    "l2_desc": "Hazel",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 23,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "EYES",
+    "l2_desc": "Pale Blue",
+    "LATEADOL": 7,
+    "FULLERFIGURE": 7,
+    "LATEADOLLEVEL": 21,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Afro",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Ash Blonde",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Black",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Bleached Blonde",
+    "LATEADOL": 4,
+    "FULLERFIGURE": 4,
+    "LATEADOLLEVEL": 4,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Bright Red",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Brunette",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 13,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Copper Red",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Dark Brunette",
+    "LATEADOL": 15,
+    "FULLERFIGURE": 15,
+    "LATEADOLLEVEL": 15,
+    "NOPREF": 10,
+    "SIMPLE": 6
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Deep Grey",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Dyed/Coloured",
+    "LATEADOL": 4,
+    "FULLERFIGURE": 4,
+    "LATEADOLLEVEL": 4,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Fair",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Light Red",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Mid Brown",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "Regular Blonde",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "HAIR",
+    "l2_desc": "White Blonde",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 8,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "MONS",
+    "l2_desc": "Flat / Retreating",
+    "LATEADOL": 9,
+    "FULLERFIGURE": 9,
+    "LATEADOLLEVEL": 9,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "MONS",
+    "l2_desc": "Narrow / Proud",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 12,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "MONS",
+    "l2_desc": "Narrow / Retreating",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "MONS",
+    "l2_desc": "Natural / Proud",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 6
+  },
+  {
+    "abbrev": "MONS",
+    "l2_desc": "Natural / Retreating",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 13,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "MONS",
+    "l2_desc": "Plump / Proud",
+    "LATEADOL": 17,
+    "FULLERFIGURE": 17,
+    "LATEADOLLEVEL": 17,
+    "NOPREF": 10,
+    "SIMPLE": 8
+  },
+  {
+    "abbrev": "MONS",
+    "l2_desc": "Plump / Retreating",
+    "LATEADOL": 16,
+    "FULLERFIGURE": 16,
+    "LATEADOLLEVEL": 16,
+    "NOPREF": 10,
+    "SIMPLE": 7
+  },
+  {
+    "abbrev": "MONS",
+    "l2_desc": "Unattractive",
+    "LATEADOL": 2,
+    "FULLERFIGURE": 2,
+    "LATEADOLLEVEL": 2,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Armenia",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Belarus",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Belgium",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 1,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Brazil",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Canada",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 1,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "China",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 1,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Colombia",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 1,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Croatia",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Czech Republic",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "France",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 1,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Germany",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Greece",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Hungary",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Japan",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Latvia",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Moldova",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Not Known",
+    "LATEADOL": 5,
+    "FULLERFIGURE": 5,
+    "LATEADOLLEVEL": 5,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Poland",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Romania",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 1,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Russia",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Slovenia",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Spain",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Thailand",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Ukraine",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "United Kingdom",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "USA",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NATN",
+    "l2_desc": "Venezuela",
+    "LATEADOL": 1,
+    "FULLERFIGURE": 1,
+    "LATEADOLLEVEL": 1,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NPCL",
+    "l2_desc": "Dark",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "NPCL",
+    "l2_desc": "Normal",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 10,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "NPCL",
+    "l2_desc": "Pale",
+    "LATEADOL": 6,
+    "FULLERFIGURE": 6,
+    "LATEADOLLEVEL": 6,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "NPPF",
+    "l2_desc": "Not Puffy",
+    "LATEADOL": 18,
+    "FULLERFIGURE": 18,
+    "LATEADOLLEVEL": 18,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "NPPF",
+    "l2_desc": "Puffy",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "NPPF",
+    "l2_desc": "Slightly Puffy",
+    "LATEADOL": 16,
+    "FULLERFIGURE": 16,
+    "LATEADOLLEVEL": 16,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "NPPF",
+    "l2_desc": "Very Puffy",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 12,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "NPSH",
+    "l2_desc": "Flat",
+    "LATEADOL": 9,
+    "FULLERFIGURE": 9,
+    "LATEADOLLEVEL": 9,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "NPSH",
+    "l2_desc": "Pert",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 13,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "NPSH",
+    "l2_desc": "Slightly Pert",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "NPSH",
+    "l2_desc": "Very Pert",
+    "LATEADOL": 15,
+    "FULLERFIGURE": 15,
+    "LATEADOLLEVEL": 15,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "NPSZ",
+    "l2_desc": "Large",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 8,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "NPSZ",
+    "l2_desc": "Normal",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "NPSZ",
+    "l2_desc": "Small",
+    "LATEADOL": 13,
+    "FULLERFIGURE": 13,
+    "LATEADOLLEVEL": 13,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "NPSZ",
+    "l2_desc": "Tiny",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 14,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "NPSZ",
+    "l2_desc": "Very Large",
+    "LATEADOL": 4,
+    "FULLERFIGURE": 4,
+    "LATEADOLLEVEL": 4,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "PUAT",
+    "l2_desc": "No Protrusion",
+    "LATEADOL": 14,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 14,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "PUAT",
+    "l2_desc": "Noticeable Protrusion",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "PUAT",
+    "l2_desc": "Plump No Protrusion",
+    "LATEADOL": 18,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 18,
+    "NOPREF": 10,
+    "SIMPLE": 6
+  },
+  {
+    "abbrev": "PUAT",
+    "l2_desc": "Plump Slight Protrusion",
+    "LATEADOL": 16,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 16,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "PUAT",
+    "l2_desc": "Slight Protrusion",
+    "LATEADOL": 10,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 10,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  },
+  {
+    "abbrev": "PUAT",
+    "l2_desc": "Unsightly",
+    "LATEADOL": 4,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 4,
+    "NOPREF": 10,
+    "SIMPLE": 1
+  },
+  {
+    "abbrev": "YTHF",
+    "l2_desc": "Early Twenties",
+    "LATEADOL": 11,
+    "FULLERFIGURE": 11,
+    "LATEADOLLEVEL": 11,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "YTHF",
+    "l2_desc": "Late Teens",
+    "LATEADOL": 12,
+    "FULLERFIGURE": 12,
+    "LATEADOLLEVEL": 12,
+    "NOPREF": 10,
+    "SIMPLE": 4
+  },
+  {
+    "abbrev": "YTHF",
+    "l2_desc": "Late Twenties",
+    "LATEADOL": 4,
+    "FULLERFIGURE": 4,
+    "LATEADOLLEVEL": 4,
+    "NOPREF": 10,
+    "SIMPLE": 2
+  },
+  {
+    "abbrev": "YTHF",
+    "l2_desc": "Mid Teens",
+    "LATEADOL": 15,
+    "FULLERFIGURE": 15,
+    "LATEADOLLEVEL": 15,
+    "NOPREF": 10,
+    "SIMPLE": 5
+  },
+  {
+    "abbrev": "YTHF",
+    "l2_desc": "Mid Twenties",
+    "LATEADOL": 8,
+    "FULLERFIGURE": 8,
+    "LATEADOLLEVEL": 8,
+    "NOPREF": 10,
+    "SIMPLE": 3
+  }
+]

@@ -62,9 +62,29 @@ BEGIN
 					m.BR_url,
 					m.PF_url,
 					m.PR_url,
-					m.AR_url
+					m.AR_url,
+					ap.ASHP,
+					ap.ASIZ,
+					ap.ATTR,
+					ap.BILD,
+					ap.BRDR,
+					ap.BRSH,
+					ap.BSIZ,
+					ap.CMPX,
+					ap.ETHN,
+					ap.EYES,
+					ap.HAIR,
+					ap.MONS,
+					ap.NPCL,
+					ap.NPPF,
+					ap.NPSH,
+					ap.NPSZ,
+					ap.PUAT,
+					ap.YTHF
 				FROM 
 					GRLS.pv_model_extended m
+					INNER JOIN GRLS.bv_model_attribute_pivot ap
+					ON m.id = ap.model_id
 				WHERE 
 					m.id = @model_id
 			END
@@ -89,11 +109,31 @@ BEGIN
 					m.BR_url,
 					m.PF_url,
 					m.PR_url,
-					m.AR_url
+					m.AR_url,
+					ap.ASHP,
+					ap.ASIZ,
+					ap.ATTR,
+					ap.BILD,
+					ap.BRDR,
+					ap.BRSH,
+					ap.BSIZ,
+					ap.CMPX,
+					ap.ETHN,
+					ap.EYES,
+					ap.HAIR,
+					ap.MONS,
+					ap.NPCL,
+					ap.NPPF,
+					ap.NPSH,
+					ap.NPSZ,
+					ap.PUAT,
+					ap.YTHF
 				INTO
 					#temp
 				FROM 
 					GRLS.pv_model_extended m
+					INNER JOIN GRLS.bv_model_attribute_pivot ap
+					ON m.id = ap.model_id
 				WHERE
 					(m.is_excluded = 0 OR m.is_excluded = @show_excluded)
 				

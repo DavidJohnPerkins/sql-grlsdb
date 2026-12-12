@@ -27,8 +27,8 @@ BEGIN
 			@v_sof			float			= (SELECT JSON_VALUE(@p_input_json, '$."standout_factor"'))
 
 	DECLARE @v_model_id	int 	= (SELECT m.id FROM GRLS.model m WHERE m.sobriquet = @v_sobr),
-			@v_l1_id	int 	= (SELECT l1.l1_id FROM GRLS.attribute_level_1 l1 WHERE l1.abbrev = @v_l1_abbrev),
-			@v_l2_id	int 	= (SELECT l2.l2_id FROM GRLS.attribute_level_2 l2 WHERE l2.l2_desc = @v_l2_desc)
+			@v_l1_id	int 	= (SELECT l1.l1_id FROM GRLS.attribute_level_1 l1 WHERE l1.abbrev = @v_l1_abbrev)
+	DECLARE @v_l2_id	int 	= (SELECT l2.l2_id FROM GRLS.attribute_level_2 l2 WHERE l2.l2_desc = (SELECT JSON_VALUE(@p_input_json, '$."l2_desc"')) AND l2.l1_id = @v_l1_id)
 
 	BEGIN TRY
 		
