@@ -23,17 +23,26 @@ BEGIN
 
 	SET NOCOUNT ON
 
+	DECLARE @added	varchar(5) = (SELECT JSON_VALUE(@p_input_json, '$."added"'))
+
 	DECLARE @images TABLE (
-		image_name varchar(200)
+		image_name 	varchar(200),
+		model_id	int
 	)
 
 	BEGIN TRY 
 
+		IF ISNULL(@added, '') = ''
+			RAISERROR ('The added attribute is not present - operation failed.', 16, 1)
+
+		IF @added NOT IN ('yes', 'no', 'all')
+			RAISERROR ('The added attribute is yes / no / all - operation failed.', 16, 1)
+
 		IF @p_execute = 1
 		BEGIN
-			INSERT INTO @images (image_name)
-			SELECT value
-			FROM OPENJSON(@p_input_json);
+			INSERT INTO @images (image_name, model_id)
+			SELECT value, 0
+			FROM OPENJSON(@p_input_json, '$.images');
 
 			WITH w_sql_image AS (
 				SELECT 
@@ -46,15 +55,29 @@ BEGIN
 				WHERE
 					im.image_type_id = 1
 			)
-			SELECT 
-				i.image_name,
-				ISNULL(s.model_id, 0) AS model_id
-			FROM 
-				@images i 
-				LEFT OUTER JOIN w_sql_image s
+			UPDATE 
+				i
+			SET
+				i.model_id = s.model_id
+			FROM
+				@images i
+				INNER JOIN w_sql_image s
 				ON i.image_name = s.image_url
-			ORDER BY 
+
+			--select * from @images
+			IF @added = 'yes'
+				DELETE FROM @images WHERE model_id = 0
+				
+			IF @added = 'no'
+				DELETE FROM @images WHERE model_id != 0
+				
+			SELECT
+				i.*
+			FROM 
+				@images i
+			ORDER BY
 				i.image_name
+
 		END
 	END TRY
 

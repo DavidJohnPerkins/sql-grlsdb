@@ -27,16 +27,16 @@ CREATE VIEW GRLS.pv_model_short AS
 	w_rank AS (
 		SELECT
 			mr.model_id,
+			s.scheme_abbrev,
 			CONVERT(varchar, mr.rank) + '/' + CONVERT(varchar, mr.scheme_max_rank) AS ranking
 		FROM
 			GRLS.dv_model_rank_by_scheme mr
 			INNER JOIN GRLS.attribute_scheme s
 			ON mr.scheme_id_l1 = s.scheme_id
-		WHERE
-			s.scheme_abbrev = 'SIMPLE'
 	)
 	SELECT 
 		m.id,
+		mr.scheme_abbrev,
 		m.is_excluded,
 		m.sobriquet,
 		mn.model_name AS principal_name,
@@ -47,6 +47,7 @@ CREATE VIEW GRLS.pv_model_short AS
 		img.TH_url,
 		COALESCE(mc.movie_count, 0) AS movie_count
 	FROM
+		COMMON.bv_environment e,
 		GRLS.model m
 		INNER JOIN GRLS.model_name mn
 		ON m.id = mn.model_id AND mn.is_principal_name = 1
@@ -79,6 +80,7 @@ CREATE VIEW GRLS.pv_model_short AS
 		) img
 		INNER JOIN GRLS.bv_model_attribute_simple al
 		ON m.id = al.model_id AND al.abbrev = 'NATN'
+	WHERE
+		mr.scheme_abbrev = e.default_scheme
 		
 GO
-PRINT '########## GRLS.pv_model_short created successfully ##########'

@@ -17,7 +17,8 @@ CREATE VIEW COMMON.bv_environment AS
 
 		SELECT 
 			CASE COMMON.environment_value('USE_STANDOUT', 'FALSE') WHEN 'TRUE' THEN 1 ELSE 0 END AS use_so,
-			CASE COMMON.environment_value('SHOW_EXCLUDED_MODEL', 'FALSE') WHEN 'TRUE' THEN 1 ELSE 0 END AS show_excluded
+			CASE COMMON.environment_value('SHOW_EXCLUDED_MODEL', 'FALSE') WHEN 'TRUE' THEN 1 ELSE 0 END AS show_excluded,
+			COMMON.environment_value('DEFAULT_SCHEME', 'SIMPLE') AS default_scheme
 
 GO
 

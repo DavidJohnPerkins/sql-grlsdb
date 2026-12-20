@@ -24,8 +24,9 @@ BEGIN
 	SET NOCOUNT ON
 
 	BEGIN TRY 
-		DECLARE @search_term varchar(50) = (SELECT JSON_VALUE(@p_input_json, '$."search_term"')),
-				@show_excluded	bit = (SELECT e.show_excluded FROM COMMON.bv_environment e)
+		DECLARE @search_term	varchar(50) = (SELECT JSON_VALUE(@p_input_json, '$."search_term"')),
+				@show_excluded	bit = (SELECT e.show_excluded FROM COMMON.bv_environment e),
+				@default_scheme	varchar(20) = (SELECT e.default_scheme FROM COMMON.bv_environment e)
 
 		IF ISNULL(@search_term, '') = ''
 			RAISERROR ('The search_term attribute is not present - operation failed.', 16, 1)
@@ -96,7 +97,8 @@ BEGIN
 				ON w.model_id = sfr.model_id
 			ON m.id = w.model_id
 		WHERE
-			(m.is_excluded = 0 OR m.is_excluded = @show_excluded)
+			(m.is_excluded = 0 OR m.is_excluded = @show_excluded) AND
+			m.scheme_abbrev = @default_scheme
 		ORDER BY
 			m.principal_name
 		END
