@@ -24,11 +24,14 @@ BEGIN
 	SET NOCOUNT ON
 
 	BEGIN TRY 
-		--DECLARE @abbrev	GRLS.l1_abbrev = (SELECT JSON_VALUE(@p_input_json, '$."abbrev"'))
 		DECLARE @abbrev varchar(5) = (SELECT JSON_VALUE(@p_input_json, '$."abbrev"'))
+		DECLARE @format varchar(5) = (SELECT JSON_VALUE(@p_input_json, '$."format"'))
 
 		IF ISNULL(@abbrev, '') = ''
    			RAISERROR ('The abbrev attribute is not present - operation failed.', 16, 1)
+
+		IF ISNULL(@format, '') NOT IN ('FULL', 'SHORT')
+   			RAISERROR ('The format attribute must be FULL or SHORT - operation failed.', 16, 1)
 
 		IF NOT EXISTS (SELECT 1 FROM GRLS.attribute_level_1 l1 WHERE l1.abbrev = @abbrev) AND @abbrev != 'ALL'
    			RAISERROR ('Level 1 attribute %s not found or ALL not specified - operation failed.', 16, 1, @abbrev)
@@ -54,9 +57,9 @@ BEGIN
 					ON l2.l1_id = l1.l1_id 
 					CROSS APPLY (
 						SELECT 
-							' (1.' + CONVERT(varchar,([value])) + ')' 
-						from 
-							GENERATE_SERIES(0, CASE WHEN l1.for_aggregation = 1 THEN 4 ELSE 0 END, 1) 
+							CASE @format WHEN 'FULL' THEN ' (1.' + CONVERT(varchar,([value])) + ')' ELSE '' END
+						FROM
+							GENERATE_SERIES(0, CASE WHEN l1.for_aggregation = 0 OR @format = 'SHORT' THEN 0 ELSE 4 END, 1) 
 					) x (so)
 			)
 			SELECT
